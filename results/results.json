@@ -1,0 +1,486 @@
+{
+  "parameters": {
+    "nodes": 24,
+    "duration_s": 120,
+    "packet_interval_s": 5,
+    "slot_s": 0.01,
+    "packet_airtime_s": 0.04,
+    "duty_cycle": 0.2,
+    "listen_period_s": 1.0,
+    "max_retries": 4,
+    "cw_min": 2,
+    "cw_max": 32,
+    "seed": 7,
+    "payload_bytes": 64,
+    "tx_w": 0.052,
+    "rx_w": 0.059,
+    "idle_w": 0.01,
+    "sleep_w": 5e-05
+  },
+  "results": {
+    "csma": {
+      "mode": "csma",
+      "nodes": 24,
+      "duration_s": 120,
+      "generated_packets": 576,
+      "delivered_packets": 575,
+      "dropped_packets": 0,
+      "packet_delivery_ratio": 0.9982638888888888,
+      "throughput_kbps": 2.453333333333333,
+      "average_latency_ms": 224.96765714666716,
+      "total_energy_j": 30.050079999999998,
+      "average_energy_per_node_j": 1.2520866666666666,
+      "collisions": 13,
+      "per_node": [
+        {
+          "node": 0,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 212.5
+        },
+        {
+          "node": 1,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 205.0
+        },
+        {
+          "node": 2,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 1,
+          "energy_j": 1.252,
+          "average_latency_ms": 253.75
+        },
+        {
+          "node": 3,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 2,
+          "energy_j": 1.25408,
+          "average_latency_ms": 238.955
+        },
+        {
+          "node": 4,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 3,
+          "energy_j": 1.25616,
+          "average_latency_ms": 225.971
+        },
+        {
+          "node": 5,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 196.667
+        },
+        {
+          "node": 6,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 2,
+          "energy_j": 1.25408,
+          "average_latency_ms": 214.167
+        },
+        {
+          "node": 7,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 3,
+          "energy_j": 1.25616,
+          "average_latency_ms": 271.667
+        },
+        {
+          "node": 8,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 191.667
+        },
+        {
+          "node": 9,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 2,
+          "energy_j": 1.25408,
+          "average_latency_ms": 212.917
+        },
+        {
+          "node": 10,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 3,
+          "energy_j": 1.25616,
+          "average_latency_ms": 281.25
+        },
+        {
+          "node": 11,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 3,
+          "energy_j": 1.25616,
+          "average_latency_ms": 290.506
+        },
+        {
+          "node": 12,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 3,
+          "energy_j": 1.25616,
+          "average_latency_ms": 268.803
+        },
+        {
+          "node": 13,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 1,
+          "energy_j": 1.252,
+          "average_latency_ms": 194.087
+        },
+        {
+          "node": 14,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 236.25
+        },
+        {
+          "node": 15,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 185.0
+        },
+        {
+          "node": 16,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 1,
+          "energy_j": 1.252,
+          "average_latency_ms": 204.896
+        },
+        {
+          "node": 17,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 210.417
+        },
+        {
+          "node": 18,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 194.583
+        },
+        {
+          "node": 19,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 1,
+          "energy_j": 1.252,
+          "average_latency_ms": 219.55
+        },
+        {
+          "node": 20,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24784,
+          "average_latency_ms": 217.826
+        },
+        {
+          "node": 21,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 229.167
+        },
+        {
+          "node": 22,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 1,
+          "energy_j": 1.252,
+          "average_latency_ms": 223.75
+        },
+        {
+          "node": 23,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 0,
+          "energy_j": 1.24992,
+          "average_latency_ms": 219.583
+        }
+      ]
+    },
+    "smac": {
+      "mode": "smac",
+      "nodes": 24,
+      "duration_s": 120,
+      "generated_packets": 576,
+      "delivered_packets": 564,
+      "dropped_packets": 3,
+      "packet_delivery_ratio": 0.9791666666666666,
+      "throughput_kbps": 2.4063999999999997,
+      "average_latency_ms": 2012.802972745024,
+      "total_energy_j": 7.645279999999999,
+      "average_energy_per_node_j": 0.3185533333333333,
+      "collisions": 133,
+      "per_node": [
+        {
+          "node": 0,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 1,
+          "collisions": 12,
+          "energy_j": 0.3176,
+          "average_latency_ms": 1563.88
+        },
+        {
+          "node": 1,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 10,
+          "energy_j": 0.31552,
+          "average_latency_ms": 1678.254
+        },
+        {
+          "node": 2,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 0,
+          "collisions": 10,
+          "energy_j": 0.31344,
+          "average_latency_ms": 2288.371
+        },
+        {
+          "node": 3,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 7,
+          "energy_j": 0.30928,
+          "average_latency_ms": 1629.069
+        },
+        {
+          "node": 4,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 0,
+          "collisions": 9,
+          "energy_j": 0.31136,
+          "average_latency_ms": 1753.633
+        },
+        {
+          "node": 5,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 22,
+          "energy_j": 0.34048,
+          "average_latency_ms": 3066.972
+        },
+        {
+          "node": 6,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 10,
+          "energy_j": 0.31552,
+          "average_latency_ms": 2373.339
+        },
+        {
+          "node": 7,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 13,
+          "energy_j": 0.32176,
+          "average_latency_ms": 2406.571
+        },
+        {
+          "node": 8,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 16,
+          "energy_j": 0.328,
+          "average_latency_ms": 2755.438
+        },
+        {
+          "node": 9,
+          "generated": 24,
+          "delivered": 22,
+          "dropped": 1,
+          "collisions": 22,
+          "energy_j": 0.33632,
+          "average_latency_ms": 2681.772
+        },
+        {
+          "node": 10,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 9,
+          "energy_j": 0.31344,
+          "average_latency_ms": 1971.556
+        },
+        {
+          "node": 11,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 7,
+          "energy_j": 0.30928,
+          "average_latency_ms": 1972.268
+        },
+        {
+          "node": 12,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 17,
+          "energy_j": 0.33008,
+          "average_latency_ms": 2412.112
+        },
+        {
+          "node": 13,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 0,
+          "collisions": 8,
+          "energy_j": 0.30928,
+          "average_latency_ms": 1776.174
+        },
+        {
+          "node": 14,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 1,
+          "collisions": 13,
+          "energy_j": 0.31968,
+          "average_latency_ms": 1782.729
+        },
+        {
+          "node": 15,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 16,
+          "energy_j": 0.328,
+          "average_latency_ms": 2044.838
+        },
+        {
+          "node": 16,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 14,
+          "energy_j": 0.32384,
+          "average_latency_ms": 1869.507
+        },
+        {
+          "node": 17,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 0,
+          "collisions": 5,
+          "energy_j": 0.30304,
+          "average_latency_ms": 1457.107
+        },
+        {
+          "node": 18,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 11,
+          "energy_j": 0.3176,
+          "average_latency_ms": 1426.569
+        },
+        {
+          "node": 19,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 14,
+          "energy_j": 0.32384,
+          "average_latency_ms": 1768.264
+        },
+        {
+          "node": 20,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 0,
+          "collisions": 16,
+          "energy_j": 0.32592,
+          "average_latency_ms": 1872.638
+        },
+        {
+          "node": 21,
+          "generated": 24,
+          "delivered": 24,
+          "dropped": 0,
+          "collisions": 9,
+          "energy_j": 0.31344,
+          "average_latency_ms": 1960.003
+        },
+        {
+          "node": 22,
+          "generated": 24,
+          "delivered": 22,
+          "dropped": 0,
+          "collisions": 9,
+          "energy_j": 0.30928,
+          "average_latency_ms": 2074.476
+        },
+        {
+          "node": 23,
+          "generated": 24,
+          "delivered": 23,
+          "dropped": 0,
+          "collisions": 8,
+          "energy_j": 0.30928,
+          "average_latency_ms": 1703.258
+        }
+      ]
+    }
+  }
+}
